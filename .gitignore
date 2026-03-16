@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+*.egg-info/
+venv/
+.venv/
+node_modules/
+dist/
+build/
+round-*/
+reproduction-reports/
+agent-logs/

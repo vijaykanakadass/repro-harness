@@ -1,0 +1,74 @@
+# CLAUDE.md
+<!-- Replace all [BRACKETED PLACEHOLDERS] with your project's details before using. -->
+
+## Guiding Principle
+
+The `docs/` folder is the single source of truth. The entire codebase should be re-creatable from docs alone — by a developer or AI who has never seen the code. Never condense or summarize — keep full detail.
+
+## Tech Stack
+
+- **Frontend:** [YOUR FRONTEND STACK, e.g. React 19 + Vite + Tailwind CSS v4]
+- **Backend:** [YOUR BACKEND STACK, e.g. Python 3.11+ / FastAPI]
+- **Database:** [YOUR DATABASE, e.g. PostgreSQL, SQLite, MongoDB]
+- **External APIs:** [ANY THIRD-PARTY SDKS OR APIS]
+- **Language:** [e.g. TypeScript for frontend, Python for backend]
+
+## Workflow Rules
+
+### 1. Interaction Folder
+Create a numbered folder in `docs/interactions/` for every task: `NNN-short-description/`
+
+### 2. Request
+Save what the user asked in `request.md`.
+
+### 3. Blueprint
+Before writing any code, create a plan in `plan.md`. Include: context, approach, files to create/modify/delete, verification steps.
+
+### 4. Plan Detail
+Keep full implementation detail in plans — architecture decisions, API shapes, component structure, data flow. Never condense.
+
+### 5. Green Light
+Do not implement until the user approves the plan.
+
+### 6. Decisions
+Record choices made during the interaction in `decisions.md`. Include: context, options considered, decision, reasoning, consequences.
+
+### 7. Changes
+Record files created, modified, or deleted in `changes.md`.
+
+### 8. Outcome
+Write what was actually built in `outcome.md`.
+
+### 9. Paper Trail
+Report which interaction folder was created or updated. Use "Report" not "Summarize".
+
+## Code Conventions
+
+### Frontend ([YOUR LANGUAGE])
+- [YOUR CONVENTIONS, e.g. Functional components with hooks]
+- [YOUR STYLING APPROACH, e.g. Tailwind CSS utility classes]
+- [YOUR EXPORT STYLE, e.g. Named exports for components]
+- [YOUR FOLDER CONVENTIONS, e.g. src/lib/ for utilities, src/components/ for reusable components]
+
+### Backend ([YOUR LANGUAGE])
+- [YOUR CONVENTIONS, e.g. FastAPI with Pydantic for validation]
+- [YOUR FOLDER CONVENTIONS, e.g. app/routers/ for API endpoints, app/services/ for business logic]
+- [YOUR NAMING CONVENTIONS, e.g. snake_case for functions, PascalCase for classes]
+
+## Folder Structure
+
+```
+[YOUR PROJECT ROOT]/
+  [YOUR FRONTEND DIR]/
+    src/
+      components/         Reusable UI components
+      pages/              Route-level page components
+      lib/                Utilities
+  [YOUR BACKEND DIR]/
+    app/
+      routers/            API route handlers
+      services/           Business logic
+      lib/                Shared utilities
+  docs/
+    interactions/         Chronological interaction records
+```
